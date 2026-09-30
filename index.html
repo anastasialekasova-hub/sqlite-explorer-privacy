@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQLite Explorer — Privacy Policy</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27 fill=%27none%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%278.8%27 fill=%27%23007d5f%27/%3E%3Crect x=%279.3%27 y=%279.3%27 width=%2721.4%27 height=%2721.4%27 stroke=%27%23f9fdfb%27 stroke-width=%273.4%27/%3E%3Cpath d=%27M9.3 16H30.7M16 16V30.7%27 stroke=%27%23f9fdfb%27 stroke-width=%273.4%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  /* Product palette: the app's dark theme (neutrals hue 165–170, accent oklch(76% 0.12 170)) — same as the welcome page. */
+  :root {
+    --bg: #141a18;
+    --border: #323a37;
+    --text: #eaf0ed;
+    --body: #c7d0cc;
+    --faint: #818c87;
+    --accent: #52caa5;
+  }
+  body {
+    background: var(--bg); color: var(--text);
+    font: 17px/1.6 "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+    font-synthesis: none;
+  }
+  .shell { max-width: 680px; margin: 0 auto; padding: 56px 24px 96px; }
+  .brand { display: flex; align-items: center; gap: 13px; margin-bottom: 40px; }
+  .mark { display: flex; flex: 0 0 auto; }
+  .brand b { font-size: 15px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+  h1 { font-size: 32px; letter-spacing: -0.02em; line-height: 1.15; }
+  .updated { margin-top: 8px; font-size: 14px; color: var(--faint); }
+  h2 { margin-top: 36px; font-size: 20px; letter-spacing: -0.01em; }
+  p, li { margin-top: 10px; color: var(--body); }
+  ul { margin-top: 10px; padding-left: 22px; }
+  strong { color: var(--text); }
+  code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .92em; overflow-wrap: anywhere; }
+  a { color: var(--accent); }
+  footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border); font-size: 14px; color: var(--faint); }
+</style>
+</head>
+<body>
+  <div class="shell">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="40" height="40" rx="8.8" fill="#007d5f"/><rect x="9.3" y="9.3" width="21.4" height="21.4" stroke="#f9fdfb" stroke-width="3.4"/><path d="M9.3 16H30.7M16 16V30.7" stroke="#f9fdfb" stroke-width="3.4"/></svg></span>
+      <b>SQLite Explorer</b>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: September 30, 2026</p>
+
+    <p>SQLite Explorer is a browser extension that opens SQLite database files in a Chrome tab.
+       This policy describes exactly what it does with your data: it reads the file you open on
+       your own device and sends nothing to us or to anyone else.</p>
+
+    <h2>What the extension collects</h2>
+    <p><strong>Nothing.</strong> The extension does not collect, store on a server, sell or
+       share personal data, browsing history, database contents or usage statistics. It has no
+       accounts, no tracking and no third-party analytics inside the extension.</p>
+
+    <h2>Your database files</h2>
+    <p>A file you open is read into the memory of that tab, on your device, by a copy of the
+       SQLite library that ships inside the extension (compiled to WebAssembly). The file is
+       not uploaded and not copied to another place, and the original on your disk is not
+       changed. Closing the tab clears it from memory. CSV exports and saved BLOB values are
+       created on your device and handed to Chrome as ordinary downloads. The extension
+       itself makes <strong>no network requests</strong> at all.</p>
+
+    <h2>What stays in your browser</h2>
+    <p>One thing: the draft of the query you typed in the SQL console (with a format version
+       number next to it), so that it is still there the next time you open the extension. It is kept in your browser's extension
+       storage (<code>chrome.storage.local</code>), is not synced to other devices, and is
+       deleted automatically when you remove the extension. File names, file paths and the
+       contents of your databases are not stored.</p>
+
+    <h2>Pages the extension opens</h2>
+    <ul>
+      <li>After installation it opens a one-time <strong>welcome page</strong>, and after removal
+          your browser opens a <strong>feedback page</strong> — both are ordinary web pages hosted
+          on GitHub Pages. They may use standard, anonymous web analytics.</li>
+      <li>Like other websites, these pages and this policy are served by third parties: GitHub
+          Pages hosts them and Google Fonts provides the typeface. Both receive your IP address
+          and basic browser details when a page loads.</li>
+      <li>Feedback you choose to submit on the removal page (a reason and an optional comment)
+          is sent to the developer via Google Forms, and only when you press
+          <strong>Send feedback</strong>. Submitting it is entirely optional and it contains only
+          what you pick and type — no identifiers are attached by the page.</li>
+    </ul>
+
+    <h2>Permissions, explained</h2>
+    <ul>
+      <li><strong>storage</strong> — to keep the draft of your SQL query in your browser. This is
+          the only permission the extension asks for.</li>
+      <li>The extension cannot read the websites you visit or your browsing history, and it does
+          not run on web pages. It reads only the files you drop or pick yourself.</li>
+    </ul>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the updated version will be published at this address with a new
+       date above.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? <a href="https://github.com/anastasialekasova-hub/sqlite-explorer-privacy/issues" target="_blank" rel="noopener">Open an issue on GitHub</a>.</p>
+
+    <footer>SQLite is a registered trademark of Hipp, Wyrick &amp; Company, Inc. SQLite Explorer is an independent project and is not affiliated with, sponsored by or endorsed by the SQLite project or Hipp, Wyrick &amp; Company, Inc.</footer>
+  </div>
+</body>
+</html>
