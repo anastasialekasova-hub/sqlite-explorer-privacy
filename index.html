@@ -65,30 +65,43 @@
        itself makes <strong>no network requests</strong> at all.</p>
 
     <h2>What stays in your browser</h2>
-    <p>One thing: the draft of the query you typed in the SQL console (with a format version
-       number next to it), so that it is still there the next time you open the extension. It is kept in your browser's extension
-       storage (<code>chrome.storage.local</code>), is not synced to other devices, and is
-       deleted automatically when you remove the extension. File names, file paths and the
-       contents of your databases are not stored.</p>
+    <p>Two small records, both in your browser's extension storage
+       (<code>chrome.storage.local</code>):</p>
+    <ul>
+      <li>the draft of the query you typed in the SQL console (with a format version number next
+          to it), so that it is still there the next time you open the extension;</li>
+      <li>the state of the rating question: on which days you opened a database (the dates only,
+          up to five), whether you already answered and whether you chose "Not now", so that the
+          question appears once, after a few days of use, and not again after you answer.</li>
+    </ul>
+    <p>Neither record is synced to other devices or sent anywhere, and both are deleted
+       automatically when you remove the extension. File names, file paths and the contents of
+       your databases are not stored.</p>
 
     <h2>Pages the extension opens</h2>
     <ul>
       <li>After installation it opens a one-time <strong>welcome page</strong>, and after removal
           your browser opens a <strong>feedback page</strong> — both are ordinary web pages hosted
           on GitHub Pages. They may use standard web analytics.</li>
+      <li>After a few days of use the extension may ask whether it is useful. A rating of 4 or 5
+          stars opens the extension's reviews page in the Chrome Web Store; 1 to 3 stars opens a
+          short feedback form on the same GitHub Pages site. Both open only when you click a star,
+          as an ordinary link in a new tab; the extension itself sends nothing.</li>
       <li>Like other websites, these pages and this policy are served by third parties: GitHub
           Pages hosts them and Google Fonts provides the typeface. Both receive your IP address
           and basic browser details when a page loads.</li>
-      <li>Feedback you choose to submit on the removal page (a reason and an optional comment)
-          is sent to the developer via Google Forms, and only when you press
+      <li>Feedback you choose to submit on the removal page or the feedback form (a reason, an
+          optional comment and, on the feedback form, an optional email address for a reply) is
+          sent to the developer via Google Forms, and only when you press
           <strong>Send feedback</strong>. Submitting it is entirely optional and it contains only
-          what you pick and type — no identifiers are attached by the page.</li>
+          what you pick and type — no identifiers are attached by the page. An email address you
+          leave is used only to reply to you.</li>
     </ul>
 
     <h2>Permissions, explained</h2>
     <ul>
-      <li><strong>storage</strong> — to keep the draft of your SQL query in your browser. This is
-          the only permission the extension asks for.</li>
+      <li><strong>storage</strong> — to keep the draft of your SQL query and the state of the
+          rating question in your browser. This is the only permission the extension asks for.</li>
       <li>The extension cannot read the websites you visit or your browsing history, and it does
           not run on web pages. It reads only the files you drop or pick yourself.</li>
     </ul>
